@@ -97,15 +97,15 @@ A multilingual Hindi, Telugu, and English prototype for ration inquiries and a h
 </tr>
 </table>
 
-## RouteX live demo
+## Live project demos
 
-Three screenshots from the deployed app. Click a screen to open it.
+Screenshots captured from the public apps. Click a preview to open the live project.
 
 <table>
 <tr>
-<td width="33%" align="center"><a href="https://route-x-sand.vercel.app/"><img src="https://raw.githubusercontent.com/RuthvikKarne/RouteX/main/docs/screenshots/overview.jpg" alt="RouteX live demo landing page" width="100%" /></a><br /><strong>Landing page</strong></td>
-<td width="33%" align="center"><a href="https://route-x-sand.vercel.app/playground"><img src="https://raw.githubusercontent.com/RuthvikKarne/RouteX/main/docs/screenshots/playground.jpg" alt="RouteX playground" width="100%" /></a><br /><strong>Playground</strong></td>
-<td width="33%" align="center"><a href="https://route-x-sand.vercel.app/benchmarks"><img src="https://raw.githubusercontent.com/RuthvikKarne/RouteX/main/docs/screenshots/benchmarks.jpg" alt="RouteX benchmark center" width="100%" /></a><br /><strong>Benchmarks</strong></td>
+<td width="33%" align="center"><a href="https://route-x-sand.vercel.app/"><img src="https://raw.githubusercontent.com/RuthvikKarne/RouteX/main/docs/screenshots/overview.jpg" alt="RouteX live demo landing page" width="100%" /></a><br /><strong>RouteX</strong><br /><sub>Adaptive LLM routing</sub></td>
+<td width="33%" align="center"><a href="https://document-q-a-bot-rag.vercel.app/"><img src="https://raw.githubusercontent.com/RuthvikKarne/Document-Q-A-BOT-RAG/main/docs/screenshots/live-workspace.jpg" alt="PaperMind document upload and question workspace" width="100%" /></a><br /><strong>PaperMind</strong><br /><sub>Document Q&amp;A with cited sources</sub></td>
+<td width="33%" align="center"><a href="https://aawaaz-e-ration.vercel.app/"><img src="https://raw.githubusercontent.com/RuthvikKarne/-Aawaaz-e-Ration/main/docs/screenshots/beneficiary-demo.jpg" alt="Aawaaz-e-Ration Hindi voice assistant using a sample account" width="100%" /></a><br /><strong>Aawaaz-e-Ration</strong><br /><sub>Multilingual voice-first PDS demo</sub></td>
 </tr>
 </table>
 
