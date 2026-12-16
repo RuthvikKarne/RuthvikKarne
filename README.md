@@ -24,6 +24,8 @@ Currently exploring distributed systems, system design, and practical AI enginee
 
 ## Selected projects
 
+[![RouteX CI](https://github.com/RuthvikKarne/RouteX/actions/workflows/ci.yml/badge.svg)](https://github.com/RuthvikKarne/RouteX/actions/workflows/ci.yml) [![DocuIntel CI](https://github.com/RuthvikKarne/docuintel-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/RuthvikKarne/docuintel-ai/actions/workflows/ci.yml)
+
 <table>
 <tr>
 <td width="50%" valign="top">
