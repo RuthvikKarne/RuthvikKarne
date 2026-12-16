@@ -24,7 +24,7 @@ Currently exploring distributed systems, system design, and practical AI enginee
 
 ## Selected projects
 
-[![RouteX CI](https://github.com/RuthvikKarne/RouteX/actions/workflows/ci.yml/badge.svg)](https://github.com/RuthvikKarne/RouteX/actions/workflows/ci.yml) [![DocuIntel CI](https://github.com/RuthvikKarne/docuintel-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/RuthvikKarne/docuintel-ai/actions/workflows/ci.yml)
+[![RouteX CI](https://github.com/RuthvikKarne/RouteX/actions/workflows/ci.yml/badge.svg)](https://github.com/RuthvikKarne/RouteX/actions/workflows/ci.yml) [![DocuIntel CI](https://github.com/RuthvikKarne/docuintel-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/RuthvikKarne/docuintel-ai/actions/workflows/ci.yml) [![Messaging frontend CI](https://github.com/RuthvikKarne/real-time-messaging-platform/actions/workflows/frontend-ci.yml/badge.svg)](https://github.com/RuthvikKarne/real-time-messaging-platform/actions/workflows/frontend-ci.yml)
 
 <table>
 <tr>
