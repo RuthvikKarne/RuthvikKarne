@@ -57,7 +57,7 @@ Combines skill and workload recommendations with capacity-aware batch planning, 
 ### [PaperMind](https://github.com/RuthvikKarne/Document-Q-A-BOT-RAG)
 **Document question answering with source references**
 
-Indexes PDF passages and answers questions using semantic retrieval, Gemini, and cited filename and page references.
+Indexes PDF passages and answers questions using semantic retrieval, Gemini, and cited filename and page references. Page-aware overlapping chunks have automated unit coverage.
 
 `React` · `FastAPI` · `ChromaDB` · `Gemini`
 
