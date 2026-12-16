@@ -97,6 +97,18 @@ A multilingual Hindi, Telugu, and English prototype for ration inquiries and a h
 </tr>
 </table>
 
+## RouteX live demo
+
+Three screenshots from the deployed app. Click a screen to open it.
+
+<table>
+<tr>
+<td width="33%" align="center"><a href="https://route-x-sand.vercel.app/"><img src="https://raw.githubusercontent.com/RuthvikKarne/RouteX/main/docs/screenshots/overview.jpg" alt="RouteX live demo landing page" width="100%" /></a><br /><strong>Landing page</strong></td>
+<td width="33%" align="center"><a href="https://route-x-sand.vercel.app/playground"><img src="https://raw.githubusercontent.com/RuthvikKarne/RouteX/main/docs/screenshots/playground.jpg" alt="RouteX playground" width="100%" /></a><br /><strong>Playground</strong></td>
+<td width="33%" align="center"><a href="https://route-x-sand.vercel.app/benchmarks"><img src="https://raw.githubusercontent.com/RuthvikKarne/RouteX/main/docs/screenshots/benchmarks.jpg" alt="RouteX benchmark center" width="100%" /></a><br /><strong>Benchmarks</strong></td>
+</tr>
+</table>
+
 ## Experience
 
 **Full Stack Developer Intern · Validly (Remote)**
